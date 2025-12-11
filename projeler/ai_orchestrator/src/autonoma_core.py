@@ -10,7 +10,7 @@ from datetime import datetime
 DASHBOARD_API_URL = "http://localhost:8000/api/log"
 DASHBOARD_CMD_URL = "http://localhost:8000/api/commands"
 
-class MetaEvent:
+class AutonomaEvent:
     """Standard event structure for the ecosystem."""
     def __init__(self, source, type, payload, level="INFO"):
         self.id = str(uuid.uuid4())
@@ -34,7 +34,7 @@ class MetaEvent:
 class EventBroadcaster:
     """Handles communication with the central nervous system (Dashboard)."""
     @staticmethod
-    def broadcast(event: MetaEvent):
+    def broadcast(event: AutonomaEvent):
         try:
             requests.post(DASHBOARD_API_URL, json=event.to_dict(), timeout=0.1)
         except:
@@ -51,7 +51,7 @@ class EventBroadcaster:
         return []
 
 class Agent:
-    """Base class for all Meta-Agents."""
+    """Base class for all Autonoma-Agents."""
     def __init__(self, name, role):
         self.name = name
         self.role = role
@@ -60,7 +60,7 @@ class Agent:
         self.system_id = f"{role}_{name}" # e.g. BAKIM_AI_Sentinell
     
     def log(self, message, level="INFO"):
-        event = MetaEvent(
+        event = AutonomaEvent(
             source=self.system_id,
             type="LOG",
             payload=message,

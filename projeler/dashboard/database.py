@@ -3,7 +3,7 @@ import sqlite3
 import json
 from datetime import datetime
 
-DB_FILE = "meta.db"
+DB_FILE = "autonoma.db"
 
 class NeuralMemory:
     def __init__(self):

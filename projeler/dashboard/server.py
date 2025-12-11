@@ -127,7 +127,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
 def run(port=8000):
     server_address = ('', port)
     httpd = HTTPServer(server_address, DashboardHandler)
-    print(f"🧠 Meta-Nervous System (Persistent) Active on port {port}...")
+    print(f"🧠 Autonoma-Nervous System (Persistent) Active on port {port}...")
     httpd.serve_forever()
 
 if __name__ == "__main__":

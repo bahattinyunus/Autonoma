@@ -2,7 +2,7 @@
 import time
 import random
 
-class MetaAgent:
+class AutonomaAgent:
     def __init__(self, name, role):
         self.name = name
         self.role = role
@@ -11,14 +11,14 @@ class MetaAgent:
         print(f"[{self.role}] {self.name}: {message}")
         time.sleep(0.5)
 
-class Planner(MetaAgent):
+class Planner(AutonomaAgent):
     def plan(self, goal):
         self.report(f"Analiz ediliyor: '{goal}'")
         steps = ["Veri Toplama", "Model Eğitimi", "API Entegrasyonu"]
         self.report(f"Plan oluşturuldu: {steps}")
         return steps
 
-class Coder(MetaAgent):
+class Coder(AutonomaAgent):
     def execute(self, step):
         self.report(f"Kod yazılıyor: {step}...")
         time.sleep(1)
@@ -28,7 +28,7 @@ class Coder(MetaAgent):
         self.report("✅ Kod derlendi ve test edildi.")
         return True
 
-class Reviewer(MetaAgent):
+class Reviewer(AutonomaAgent):
     def review(self, step):
         self.report(f"Gözden geçiriliyor: {step}")
         if random.random() > 0.9:

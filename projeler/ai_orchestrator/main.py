@@ -7,7 +7,7 @@ import random
 # Add src to path
 sys.path.append(os.path.join(os.path.dirname(__file__), 'src'))
 
-from meta_core import Agent
+from autonoma_core import Agent
 
 class Planner(Agent):
     def plan(self, goal):
