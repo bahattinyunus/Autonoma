@@ -77,7 +77,9 @@ Bu sistemi ayakta tutan "Dijital İşçiler" şunlardır:
 
 ---
 
-## � Meta-Ops Interface (Dashboard)
+## 💻 Meta-Ops Interface (Dashboard)
+![Dashboard Showcase](assets/dashboard_v5_showcase.png)
+
 Tek bir HTML dosyasında çalışan, **Siber-Komuta Merkezi**.
 *   **Teknoloji**: HTML5, TailwindCSS, Three.js, Web Speech API.
 *   ** Omni-Interface Özelliği (v5.2)**:
