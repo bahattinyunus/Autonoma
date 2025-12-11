@@ -1,0 +1,27 @@
+name: Meta-Engineering CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v3
+
+    - name: Set up Python 3.10
+      uses: actions/setup-python@v3
+      with:
+        python-version: "3.10"
+
+    - name: Verify AI Orchestrator POC
+      run: python projeler/ai_orchestrator/main.py
+
+    - name: Verify Predictive Maintenance POC (Dry Run)
+      # Simülasyon olduğu için 5 saniye çalıştırıp kapatacağız veya sadece syntax check yapacağız.
+      # Burada sadece syntax check yapalım (-m py_compile)
+      run: python -m py_compile projeler/predictive_maintenance/main.py
