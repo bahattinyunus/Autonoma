@@ -107,6 +107,8 @@ Sistem, pasif bir yazılım değildir. Saldırılara aktif karşılık verir.
 ---
 
 ## 📜 Derin Hikaye (The Lore)
+![Lore Banner](assets/banner.png)
+
 Bu proje teknik bir demodan fazlasıdır; kendi mitolojisi olan bir evrendir. Dashboard üzerinden okunabilen belgeler:
 
 *   **[Silikon İşçiler Manifestosu](dokumanlar/the_silicon_worker.md)**: Ajanların hakları ve insan-makine simbiyozu üzerine felsefi bir metin.
