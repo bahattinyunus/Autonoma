@@ -38,7 +38,7 @@ class Reviewer(Agent):
         return True
 
 def main():
-    print("--- Meta Engineering AI Orchestration System v2.0 (Connected) ---")
+    print("--- Autonoma AI Orchestration System v2.0 (Connected) ---")
     
     # Initialize Agents
     orchestrator = Planner("Atlas", "MİMAR")

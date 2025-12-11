@@ -1,4 +1,4 @@
-# 📊 Meta Engineering Dashboard
+# 📊 Autonoma Dashboard
 
 A modern, real-time dashboard for visualizing system metrics, AI agent statuses, and predictive maintenance alerts.
 

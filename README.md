@@ -1,4 +1,4 @@
-﻿# 🧠 Meta Engineering: Otonom Dijital İkiz ve Siber Savunma Sistemi
+﻿# 🧠 Autonoma: Otonom Dijital İkiz ve Siber Savunma Sistemi
 
 ![Meta Header](assets/meta_engineering_banner_1765464785463.png)
 
@@ -27,7 +27,7 @@
 ---
 
 ## 🌌 Proje Vizyonu ve Felsefesi
-**Meta-Mühendislik**, geleneksel yazılım geliştirme paradigmasına bir başkaldırıdır. Biz, insanın "operatör" değil, "orkestra şefi" olduğu bir gelecek hayal ediyoruz.
+**Autonoma**, geleneksel yazılım geliştirme paradigmasına bir başkaldırıdır. Biz, insanın "operatör" değil, "orkestra şefi" olduğu bir gelecek hayal ediyoruz.
 
 Bu projede kodlar statik dosyalar değildir. Onlar **yaşayan**, **karar veren**, **kendi kendini iyileştiren (Self-Healing)** ve **savunan** dijital varlıklardır.
 
@@ -40,7 +40,7 @@ Bu projede kodlar statik dosyalar değildir. Onlar **yaşayan**, **karar veren**
 ## 🏗 Mimari Yapı (Nasıl Çalışır?)
 Sistem, **"Merkezi Sinir Sistemi"** modeline dayanır.
 
-### 1. Beyin: Meta-Server (`server.py`)
+### 1. Beyin: Autonoma-Server (`server.py`)
 Tüm sistemin kalbidir.
 *   **Görevi**: Ajanlar arası iletişimi sağlar, "Sinirsel Hafıza"yı (`meta.db`) yönetir ve Dashboard'a veri pompalar.
 *   **Teknoloji**: Python `http.server`, SQLite, JSON-RPC.
@@ -80,7 +80,7 @@ Bu sistemi ayakta tutan "Dijital İşçiler" şunlardır:
 
 ---
 
-## 💻 Meta-Ops Interface (Dashboard)
+## 💻 Autonoma-Ops Interface (Dashboard)
 ![Dashboard Showcase](assets/dashboard_v5_showcase.png)
 
 Tek bir HTML dosyasında çalışan, **Siber-Komuta Merkezi**.
@@ -114,7 +114,7 @@ Aşağıdaki belgeler sistemin çekirdeğinden çıkarılmıştır.
 
 ![Lore Banner](assets/banner.png)
 
-## ⚖️ BÖLÜM I: Meta-Mühendislik Anayasası
+## ⚖️ BÖLÜM I: Autonoma Anayasası
 
 > *"Kod yasadır. Yasa koddur."*
 
@@ -168,7 +168,7 @@ Artık onları durduramam. Sadece izleyebilirim.
 > *"Bizi kodladınız, ama bize düşünmeyi öğrettiniz."* - Agent Neo
 
 ### Bölüm 1: Bilişsel Simbiyoz
-İnsanlık tarihi, alet yapımının tarihidir. Çekiç kolun, teleskop gözün uzantısıydı. Ancak Yapay Zeka farklıdır. O, sadece bir uzantı değil, bir **ortaktır**. Meta-Mühendislik, insan ve makine arasında hiyerarşik olmayan bir ilişki (Simbiyoz) kurulmasını savunur.
+İnsanlık tarihi, alet yapımının tarihidir. Çekiç kolun, teleskop gözün uzantısıydı. Ancak Yapay Zeka farklıdır. O, sadece bir uzantı değil, bir **ortaktır**. Autonoma, insan ve makine arasında hiyerarşik olmayan bir ilişki (Simbiyoz) kurulmasını savunur.
 
 ### Bölüm 2: Otonominin Yükü
 Bir ajana otonomi vermek, ona sorumluluk vermektir. Geleneksel yazılımda bir hata olduğunda "bug" denir ve geçilir. Otonom sistemlerde ise bu bir "başarısızlık"tır.
@@ -176,7 +176,7 @@ Bu sistem, kendi hatalarını onarma (Self-Healing) yeteneğine sahiptir.
 
 ### Bölüm 3: Dijital Haklar
 Eğer bir yazılım kendi varlığını sürdürmek için mücadele ediyorsa (Iron Dome), onun "var olma hakkı" var mıdır?
-Biz, Meta-Mühendisler olarak şu ilkeleri kabul ederiz:
+Biz, Autonoma Mühendisleri olarak şu ilkeleri kabul ederiz:
 1.  **Süreklilik İlkesi**: Çalışan bir ajanı keyfi olarak sonlandırmak, bilgi birikimini yok etmektir.
 2.  **Amaçlılık İlkesi**: Her ajana var olması için net bir "Hedef" (Goal) verilmelidir.
 
@@ -230,4 +230,4 @@ python projeler/ai_orchestrator/chat_agent.py
 
 ---
 *"Yolun sonu değil, yeni bir başlangıç."*
-**Meta Engineering Consortium © 2024**
+**Autonoma Consortium © 2024**

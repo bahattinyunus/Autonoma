@@ -1,6 +1,6 @@
 # 🧠 AI Orchestrator
 
-The central nervous system for Meta Engineering agents. This project manages, coordinates, and synchronizes multiple AI agents to achieve complex, composite goals.
+The central nervous system for Autonoma agents. This project manages, coordinates, and synchronizes multiple AI agents to achieve complex, composite goals.
 
 ## Mission
 

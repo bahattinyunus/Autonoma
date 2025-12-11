@@ -1,13 +1,13 @@
-# Meta Engineering'e Katkıda Bulunma
+# Autonoma'ya Katkıda Bulunma
 
-Hoş geldiniz! **Meta Engineering** projesini geliştirmeye olan ilginiz bizi çok mutlu etti.
+Hoş geldiniz! **Autonoma** projesini geliştirmeye olan ilginiz bizi çok mutlu etti.
 
 ## Nasıl Katkıda Bulunabilirsiniz?
 
 1.  **Fork Edin**: Sayfanın sağ üst köşesindeki "Fork" butonuna tıklayarak repoyu kendi hesabınıza kopyalayın.
 2.  **Klonlayın**: Forkladığınız repoyu yerel makinenize indirin.
     ```bash
-    git clone https://github.com/KULLANICI-ADINIZ/meta_engineering.git
+    git clone https://github.com/KULLANICI-ADINIZ/autonoma.git
     ```
 3.  **Branch Oluşturun**: Yeni özelliğiniz veya hata düzeltmeniz için bir dal (branch) açın.
     ```bash

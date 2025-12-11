@@ -1,6 +1,6 @@
-# Meta-Mühendislik: İleri Seviye Agent Mimarileri
+# Autonoma Mühendisliği: İleri Seviye Agent Mimarileri
 
-Bu döküman, Meta-Mühendislik ekosisteminde kullanılan tasarım kalıplarını (design patterns) açıklar.
+Bu döküman, Autonoma ekosisteminde kullanılan tasarım kalıplarını (design patterns) açıklar.
 
 ## 1. Yansıma (Reflection)
 AI ajanlarının kendi çıktılarını eleştirebilme yeteneğidir.
@@ -21,7 +21,7 @@ if not feedback.is_valid:
 ## 2. Araç Kullanımı (Tool Use)
 Agentların dış dünya ile etkileşime geçmesidir. Bir LLM tek başına matematik yapamaz veya dosya okuyamaz. Ona "tool" vererek yeteneklerini artırırız.
 
-**Meta Core Yaklaşımı:**
+**Autonoma Core Yaklaşımı:**
 Biz araçları `meta_core.py` içinde tanımlarız ve agent'a "Hangi aracı kullanmak istersin?" diye sorarız.
 *   `read_file`: Dosya okuma
 *   `run_python`: Kod çalıştırma
@@ -46,4 +46,4 @@ Kısa süreli (RAM) ve uzun süreli (Vector DB) hafıza kullanımı.
 *   **Long-term**: Öğrenilen dersler (RAG yapısı ile).
 
 ---
-*Bu vizyon, Meta Engineering projelerinde (AI Orchestrator) aktif olarak kullanılmaktadır.*
+*Bu vizyon, Autonoma projelerinde (AI Orchestrator) aktif olarak kullanılmaktadır.*
