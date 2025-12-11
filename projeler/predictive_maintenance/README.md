@@ -1,16 +1,31 @@
-# Kestirimci Bakım (Predictive Maintenance) POC
+# 🤖 Predictive Maintenance System
 
-Bu proje, dönen ekipmanlardan (motor, pompa vb.) alınan sensör verileriyle arıza tahmini yapma konseptini gösterir.
+An AI-driven solution for predicting equipment failures before they happen, optimizing maintenance schedules, and reducing downtime.
 
-## Nasıl Çalışır?
-1.  Kod, zamanla yıpranan bir makineyi simüle eder.
-2.  Döngü sayısı arttıkça "titreşim" ve "sıcaklık" değerleri yükselir (Degradation Simulation).
-3.  Model, bu verileri analiz ederek makinenin "Sağlık Skorunu" hesaplar.
-4.  Sağlık skoru kritik seviyeye düştüğünde, makine bozulmadan **önce** bakım çağrısı yapar.
+## Overview
 
-## Çalıştırma
+This project utilizes machine learning algorithms to analyze sensor data and identify patterns indicating potential anomalies or failures.
+
+## Key Features
+
+-   **Data Ingestion**: Processes real-time sensor data.
+-   **Anomaly Detection**: Identifies deviations from normal operating conditions.
+-   **Failure Prediction**: Esimates Remaining Useful Life (RUL) of components.
+-   **Alerting**: Notifies maintenance teams of critical issues.
+
+## Usage
+
 ```bash
 python main.py
 ```
-## Meta-Mühendislik Açısı
-Klasik bakım "bozulunca tamir et" (Reactive) veya "her ay tamir et" (Preventive) mantığındadır. Meta-Mühendis ise veriye dayalı "gerektiğinde tamir et" (Predictive) sistemini kurar ve gereksiz bakım maliyetlerini sıfırlar.
+
+## Requirements
+
+-   Python 3.8+
+-   `scikit-learn`
+-   `pandas`
+-   `numpy`
+
+## Status
+
+✅ **Prototype Ready**: Core prediction logic implemented in `main.py`.

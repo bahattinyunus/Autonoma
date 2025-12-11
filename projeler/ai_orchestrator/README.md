@@ -1,18 +1,33 @@
-# AI Orchestrator POC
+# 🧠 AI Orchestrator
 
-Bu basit Python betiği, bir Meta-Mühendisin sistemdeki rolünü simüle eder.
+The central nervous system for Meta Engineering agents. This project manages, coordinates, and synchronizes multiple AI agents to achieve complex, composite goals.
 
-## Konsept
-Geleneksel mühendislikte, mühendis sensör verisine bakar, karar verir ve kodu kendi yazar.
-**Meta-Mühendislik** yaklaşımında ise:
-1.  Sistem veriyi otomatik toplar.
-2.  **AI Analiz Ajanı**, veriyi yorumlar ve risk raporu oluşturur.
-3.  **AI Kodlama Ajanı**, önerilen çözümü koda döker.
-4.  **Meta-Mühendis**, sadece süreci izler, doğrular ve onaylar.
+## Mission
 
-## Çalıştırma
+To move beyond single-prompt interactions and enable multi-agent workflows where specialized agents (Coder, Architect, Reviewer) collaborate autonomously.
 
-```bash
-python main.py
+## Architecture
+
+```mermaid
+graph TD
+    A[User Request] --> B{Orchestrator}
+    B --> C[Planner Agent]
+    B --> D[Coder Agent]
+    B --> E[Reviewer Agent]
+    C --> B
+    D --> B
+    E --> B
+    B --> F[Final Output]
 ```
-Bu demo, gerçek bir API anahtarı gerektirmez, mock (taklit) bir AI sınıfı kullanır.
+
+## Features
+
+-   **Task Decomposition**: Breaks down high-level goals into sub-tasks.
+-   **Agent Routing**: Assigns tasks to the most suitable agent.
+-   **Context Management**: Shares state and context between agents.
+
+## Roadmap
+
+-   [ ] Implement LangChain integration
+-   [ ] Add memory persistence (Vector DB)
+-   [ ] Build CLI interface

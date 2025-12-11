@@ -1,28 +1,33 @@
-# Katkıda Bulunma Rehberi
+# Meta Engineering'e Katkıda Bulunma
 
-Meta Mühendislik vizyonuna katkıda bulunmak istediğiniz için teşekkür ederiz! Bu proje, mühendisliğin geleceğini şekillendirmeyi amaçlayan bir topluluk girişimidir.
+Hoş geldiniz! **Meta Engineering** projesini geliştirmeye olan ilginiz bizi çok mutlu etti.
 
-## Katkı Türleri
+## Nasıl Katkıda Bulunabilirsiniz?
 
-Aşağıdaki alanlarda katkılarınızı bekliyoruz:
-
-1.  **Eğitim Yolları (`/egitim`)**: Yeni bir Meta-Mühendis için öğrenme rotaları, kaynak listeleri ve ders notları.
-2.  **POC Projeler (`/projeler`)**: AI'nın mühendislik problemlerini nasıl çözdüğünü gösteren kod örnekleri (Python, Jupyter Notebook vb.).
-3.  **Makaleler ve Strateji (`/dokumanlar`)**: AI ve mühendislik kesişimindeki teorik yazılar, analizler ve öngörüler.
-4.  **Hata Düzeltmeleri ve İyileştirmeler**: Mevcut içerikteki hataları düzeltme veya anlatımı güçlendirme.
-
-## Nasıl Katkıda Bulunurum?
-
-1.  **Fork Edin**: Bu depoyu kendi GitHub hesabınıza forklayın.
-2.  **Branch Açın**: Yapacağınız değişiklik için açıklayıcı bir branch oluşturun (örn: `yeni-egitim-rotasi` veya `fix-typo-readme`).
-3.  **Değişikliklerinizi Yapın**: İçeriği ekleyin veya düzenleyin.
-4.  **Commit ve Push**: Değişikliklerinizi commit edin ve kendi forkladığınız repoya pushlayın.
-5.  **Pull Request (PR) Gönderin**: Ana depoya bir Pull Request açın. PR açıklamasında yaptığınız değişikliği net bir şekilde anlatın.
+1.  **Fork Edin**: Sayfanın sağ üst köşesindeki "Fork" butonuna tıklayarak repoyu kendi hesabınıza kopyalayın.
+2.  **Klonlayın**: Forkladığınız repoyu yerel makinenize indirin.
+    ```bash
+    git clone https://github.com/KULLANICI-ADINIZ/meta_engineering.git
+    ```
+3.  **Branch Oluşturun**: Yeni özelliğiniz veya hata düzeltmeniz için bir dal (branch) açın.
+    ```bash
+    git checkout -b ozellik/harika-ozellik
+    ```
+4.  **Değişiklik Yapın**: Kodunuzu yazın ve projeyi geliştirin!
+5.  **Commitleyin**: Açıklayıcı commit mesajları kullanın.
+    ```bash
+    git commit -m "Harika özellik hakkında kısa açıklama"
+    ```
+6.  **Pushlayın**: Değişiklikleri forkunuza gönderin.
+    ```bash
+    git push origin ozellik/harika-ozellik
+    ```
+7.  **Pull Request Açın**: Orijinal repoya gidin ve "New Pull Request" butonuna tıklayın.
 
 ## Kurallar
 
-*   Saygılı ve yapıcı bir dil kullanın (Bkz: `CODE_OF_CONDUCT.md`).
-*   Eklediğiniz içeriklerin telif haklarına uygun olduğundan emin olun.
-*   Kod örnekleri ekliyorsanız, çalışır durumda olduğunu ve gerekli açıklamaları barındırdığını kontrol edin.
+-   **Kod Kalitesi**: Kodunuzun temiz, yorumlanmış ve mevcut stile uygun olduğundan emin olun.
+-   **Dokümantasyon**: Yeni bir özellik ekliyorsanız dokümantasyonu güncellemeyi unutmayın.
+-   **Saygı**: Lütfen tüm etkileşimlerde saygılı ve nazik olun. [Davranış Kuralları](CODE_OF_CONDUCT.md) dosyamıza göz atın.
 
-Birlikte mühendisliğin geleceğini inşa edelim! 🚀
+Katkılarınız için teşekkürler!
