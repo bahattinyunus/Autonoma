@@ -231,3 +231,7 @@ python projeler/ai_orchestrator/chat_agent.py
 ---
 *"Yolun sonu değil, yeni bir başlangıç."*
 **Autonoma Consortium © 2024**
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
