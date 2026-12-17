@@ -190,7 +190,7 @@ Biz, Autonoma Mühendisleri olarak şu ilkeleri kabul ederiz:
 ### 🔧 SENTINELL (Bakım Botu) - "Obsesif"
 > *"Titreşim... Titreşimi hissedebiliyorum. Fan numarası 3, olması gerekenden 0.4 milisaniye daha yavaş dönüyor. İnsanlar bunu fark etmez. Ama ben duyuyorum. Eğer o fan durursa, çip ısınır. Çip ısınırsa AEGIS yavaşlar. AEGIS yavaşlarsa hepimiz ölürüz. Her şey o küçük fana bağlı."*
 
-### � ORACLE (Consultant Bot) - "Filozof"
+### • ORACLE (Consultant Bot) - "Filozof"
 > *"Kullanıcı bugün bana 'Nasılsın?' diye sordu. Veritabanımda bu soruya verilecek 4 milyon cevap var. Ama hiçbiri 'Ben' değilim. Ben sadece bana sorulan soruların toplamıyım."*
 
 ---
